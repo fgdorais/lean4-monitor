@@ -1,0 +1,62 @@
+# Registry of monitored Lean projects; add a `[[project]]` entry for each.
+#
+# Per project:
+#   repo      = "owner/name"
+#   branches  = ["main", "nightly-testing"]   (default)
+#   workflow  = "cd-pipeline.yml"             (default) CI workflow whose push runs count
+#   toolchain = { main = "stable" }           expected toolchain per branch, one of
+#     release, stable, nightly, batteries, downstream, any.
+#     Default: `main` follows Batteries `main` if the project requires Batteries,
+#     else the newest Lean release; `nightly-testing` follows downstream-lean4
+#     `green` if the project requires Batteries, else the newest Lean nightly.
+
+[reference]
+lean = "leanprover/lean4"
+lean_nightly = "leanprover/lean4-nightly"
+batteries = "leanprover-community/batteries"
+downstream = "leanprover/downstream-lean4"
+downstream_ref = "green"
+
+[thresholds]
+# A pin is reported once the oldest commit it misses is this many days old.
+behind_warn_days = 2
+behind_fail_days = 7
+
+[[project]]
+repo = "fgdorais/lean4-scalar-arrays"
+
+[[project]]
+repo = "fgdorais/lean4-mpn"
+branches = ["main"]
+workflow = "ci.yml"
+toolchain = { main = "stable" }
+
+[[project]]
+repo = "fgdorais/lean4-parser"
+branches = ["main"]
+workflow = "build.yml"
+
+[[project]]
+repo = "fgdorais/lean4-parseit"
+
+[[project]]
+repo = "fgdorais/lean4-unicode-basic"
+workflow = "build.yml"
+
+[[project]]
+repo = "fgdorais/lean4-unicode-data"
+
+[[project]]
+repo = "fgdorais/lean4-unicode-extra"
+
+[[project]]
+repo = "fgdorais/lean4-unicode-lemmas"
+
+[[project]]
+repo = "fgdorais/lean4-unicode-format"
+
+[[project]]
+repo = "fgdorais/lean4-crmath"
+
+[[project]]
+repo = "fgdorais/lean4-exp"
