@@ -24,26 +24,20 @@
    "branch": "nightly-testing",
    "exists": true,
    "expected_toolchain": "leanprover/lean4:nightly-2026-12-21",
-   "findings": [
-    {
-     "check": "toolchain",
-     "level": "warn",
-     "msg": "toolchain `leanprover/lean4:nightly-2026-12-20`, expected `leanprover/lean4:nightly-2026-12-21`"
-    }
-   ],
+   "findings": [],
    "packages": [],
    "policy": "nightly",
    "repo": "fgdorais/lean4-scalar-arrays",
    "run": {
     "conclusion": "success",
-    "head_sha": "812fd1a54dcb82484fa9b4f7a2afd5ea9f748113",
-    "html_url": "https://github.com/fgdorais/lean4-scalar-arrays/actions/runs/50681505266",
+    "head_sha": "0972e2f3a68e44aa3a12d8e38faed8bf3d7ad320",
+    "html_url": "https://github.com/fgdorais/lean4-scalar-arrays/actions/runs/50885405201",
     "status": "completed",
-    "updated_at": "2026-12-20T21:22:05Z"
+    "updated_at": "2026-12-21T19:58:29Z"
    },
-   "sha": "812fd1a54dcb82484fa9b4f7a2afd5ea9f748113",
-   "status": "warn",
-   "toolchain": "leanprover/lean4:nightly-2026-12-20",
+   "sha": "0972e2f3a68e44aa3a12d8e38faed8bf3d7ad320",
+   "status": "ok",
+   "toolchain": "leanprover/lean4:nightly-2026-12-21",
    "workflow": "cd-pipeline.yml"
   },
   {
@@ -54,7 +48,7 @@
     {
      "check": "toolchain",
      "level": "fail",
-     "msg": "toolchain `leanprover/lean4:v4.37.0`, expected `leanprover/lean4:v4.37.1`"
+     "msg": "toolchain `leanprover/lean4:v4.38.0-rc2`, expected `leanprover/lean4:v4.37.1`"
     }
    ],
    "packages": [
@@ -70,21 +64,27 @@
    "repo": "fgdorais/lean4-mpn",
    "run": {
     "conclusion": "success",
-    "head_sha": "2dcf5977aed3bcef2a3870acd3544a7d7d54ac89",
-    "html_url": "https://github.com/fgdorais/lean4-mpn/actions/runs/50651089942",
+    "head_sha": "977a93ecd713e74a5fe4ccd4f977c79a4354efed",
+    "html_url": "https://github.com/fgdorais/lean4-mpn/actions/runs/50930240142",
     "status": "completed",
-    "updated_at": "2026-12-20T16:41:54Z"
+    "updated_at": "2026-12-22T00:28:58Z"
    },
-   "sha": "2dcf5977aed3bcef2a3870acd3544a7d7d54ac89",
+   "sha": "977a93ecd713e74a5fe4ccd4f977c79a4354efed",
    "status": "fail",
-   "toolchain": "leanprover/lean4:v4.37.0",
+   "toolchain": "leanprover/lean4:v4.38.0-rc2",
    "workflow": "ci.yml"
   },
   {
    "branch": "main",
    "exists": true,
    "expected_toolchain": "leanprover/lean4:v4.38.0-rc2",
-   "findings": [],
+   "findings": [
+    {
+     "check": "pin",
+     "level": "ok",
+     "msg": "batteries at `d733b2e`, `leanprover-community/batteries@main` is `68cbc0b` (behind 0.0 days)"
+    }
+   ],
    "packages": [
     {
      "inputRev": "main",
@@ -123,12 +123,12 @@
     {
      "check": "own pin",
      "level": "ok",
-     "msg": "\u00ablean4-scalar-arrays\u00bb at `26fe320`, `fgdorais/lean4-scalar-arrays@main` is `cb603f6` (behind 0.8 days)"
+     "msg": "\u00ablean4-scalar-arrays\u00bb at `26fe320`, `fgdorais/lean4-scalar-arrays@main` is `cb603f6` (behind 1.1 days)"
     },
     {
      "check": "own pin",
      "level": "ok",
-     "msg": "UnicodeFormat at `983aeaf`, `fgdorais/lean4-unicode-format@main` is `bbcdc3e` (behind 0.1 days)"
+     "msg": "UnicodeFormat at `983aeaf`, `fgdorais/lean4-unicode-format@main` is `bbcdc3e` (behind 0.5 days)"
     }
    ],
    "packages": [
@@ -177,48 +177,33 @@
      "check": "ci",
      "level": "fail",
      "msg": "build failure",
-     "url": "https://github.com/fgdorais/lean4-parseit/actions/runs/50653180526"
-    },
-    {
-     "check": "toolchain",
-     "level": "warn",
-     "msg": "toolchain `leanprover/lean4:nightly-2026-12-20`, expected `leanprover/lean4:nightly-2026-12-21`"
+     "url": "https://github.com/fgdorais/lean4-parseit/actions/runs/50885286607"
     },
     {
      "check": "own pin",
      "level": "ok",
-     "msg": "\u00ablean4-scalar-arrays\u00bb at `e90d7b3`, `fgdorais/lean4-scalar-arrays@nightly-testing` is `812fd1a` (behind 1.0 days)"
-    },
-    {
-     "check": "own pin",
-     "level": "ok",
-     "msg": "UnicodeFormat at `493ba9c`, `fgdorais/lean4-unicode-format@nightly-testing` is `666f13d` (behind 1.0 days)"
-    },
-    {
-     "check": "own pin",
-     "level": "ok",
-     "msg": "UnicodeBasic at `ca23a86`, `fgdorais/lean4-unicode-basic@nightly-testing` is `93406b0` (behind 1.0 days)"
+     "msg": "\u00ablean4-scalar-arrays\u00bb at `812fd1a`, `fgdorais/lean4-scalar-arrays@nightly-testing` is `0972e2f` (behind 0.2 days)"
     }
    ],
    "packages": [
     {
      "inputRev": "nightly-testing",
      "name": "\u00ablean4-scalar-arrays\u00bb",
-     "rev": "e90d7b3752fcfb86895be10efc1c2721a4cc874d",
+     "rev": "812fd1a54dcb82484fa9b4f7a2afd5ea9f748113",
      "subDir": null,
      "url": "https://github.com/fgdorais/lean4-scalar-arrays"
     },
     {
      "inputRev": "nightly-testing",
      "name": "UnicodeFormat",
-     "rev": "493ba9cd771160485bad8e9f949278e8949a885c",
+     "rev": "a586e99b29aada4c8d844d7aa4b98bf43df668bd",
      "subDir": null,
      "url": "https://github.com/fgdorais/lean4-unicode-format"
     },
     {
      "inputRev": "nightly-testing",
      "name": "UnicodeBasic",
-     "rev": "ca23a86d984039c2f7141c63587d92180350e633",
+     "rev": "46a1fe7ae3dfe73e4e7f28a862e79d346b5a5028",
      "subDir": null,
      "url": "https://github.com/fgdorais/lean4-unicode-basic"
     }
@@ -227,14 +212,14 @@
    "repo": "fgdorais/lean4-parseit",
    "run": {
     "conclusion": "failure",
-    "head_sha": "61465b0420b96ac3f69c3e5bc7f2fba94c096ec3",
-    "html_url": "https://github.com/fgdorais/lean4-parseit/actions/runs/50653180526",
+    "head_sha": "433fbc15ceae7a687ab84217a076feaa7513d1a7",
+    "html_url": "https://github.com/fgdorais/lean4-parseit/actions/runs/50885286607",
     "status": "completed",
-    "updated_at": "2026-12-20T16:57:02Z"
+    "updated_at": "2026-12-21T19:56:04Z"
    },
-   "sha": "61465b0420b96ac3f69c3e5bc7f2fba94c096ec3",
+   "sha": "433fbc15ceae7a687ab84217a076feaa7513d1a7",
    "status": "fail",
-   "toolchain": "leanprover/lean4:nightly-2026-12-20",
+   "toolchain": "leanprover/lean4:nightly-2026-12-21",
    "workflow": "cd-pipeline.yml"
   },
   {
@@ -261,26 +246,20 @@
    "branch": "nightly-testing",
    "exists": true,
    "expected_toolchain": "leanprover/lean4:nightly-2026-12-21",
-   "findings": [
-    {
-     "check": "toolchain",
-     "level": "warn",
-     "msg": "toolchain `leanprover/lean4:nightly-2026-12-20`, expected `leanprover/lean4:nightly-2026-12-21`"
-    }
-   ],
+   "findings": [],
    "packages": [],
    "policy": "nightly",
    "repo": "fgdorais/lean4-unicode-basic",
    "run": {
     "conclusion": "success",
-    "head_sha": "93406b0094fa3e3321ee4833fc190595ffacb0fe",
-    "html_url": "https://github.com/fgdorais/lean4-unicode-basic/actions/runs/50650981925",
+    "head_sha": "46a1fe7ae3dfe73e4e7f28a862e79d346b5a5028",
+    "html_url": "https://github.com/fgdorais/lean4-unicode-basic/actions/runs/50870270196",
     "status": "completed",
-    "updated_at": "2026-12-20T16:36:09Z"
+    "updated_at": "2026-12-21T18:35:40Z"
    },
-   "sha": "93406b0094fa3e3321ee4833fc190595ffacb0fe",
-   "status": "warn",
-   "toolchain": "leanprover/lean4:nightly-2026-12-20",
+   "sha": "46a1fe7ae3dfe73e4e7f28a862e79d346b5a5028",
+   "status": "ok",
+   "toolchain": "leanprover/lean4:nightly-2026-12-21",
    "workflow": "build.yml"
   },
   {
@@ -291,7 +270,12 @@
     {
      "check": "own pin",
      "level": "ok",
-     "msg": "UnicodeBasic at `2ab6be9`, `fgdorais/lean4-unicode-basic@main` is `9e0e709` (behind 1.0 days)"
+     "msg": "UnicodeBasic at `2ab6be9`, `fgdorais/lean4-unicode-basic@main` is `9e0e709` (behind 1.3 days)"
+    },
+    {
+     "check": "pin",
+     "level": "ok",
+     "msg": "batteries at `d733b2e`, `leanprover-community/batteries@main` is `68cbc0b` (behind 0.0 days)"
     }
    ],
    "packages": [
@@ -332,12 +316,12 @@
     {
      "check": "own pin",
      "level": "warn",
-     "msg": "UnicodeBasic at `409be26`, `fgdorais/lean4-unicode-basic@nightly-testing` is `93406b0` (behind 2.8 days)"
+     "msg": "UnicodeBasic at `409be26`, `fgdorais/lean4-unicode-basic@nightly-testing` is `46a1fe7` (behind 3.2 days)"
     },
     {
      "check": "pin",
      "level": "warn",
-     "msg": "batteries at `b053316`, `leanprover/downstream-lean4@green` is `6cebfb4` (behind 3.0 days)"
+     "msg": "batteries at `b053316`, `leanprover/downstream-lean4@green` is `6cebfb4` (behind 3.4 days)"
     }
    ],
    "packages": [
@@ -378,7 +362,7 @@
     {
      "check": "own pin",
      "level": "ok",
-     "msg": "UnicodeBasic at `2ab6be9`, `fgdorais/lean4-unicode-basic@main` is `9e0e709` (behind 1.0 days)"
+     "msg": "UnicodeBasic at `2ab6be9`, `fgdorais/lean4-unicode-basic@main` is `9e0e709` (behind 1.3 days)"
     }
    ],
    "packages": [
@@ -408,23 +392,12 @@
    "branch": "nightly-testing",
    "exists": true,
    "expected_toolchain": "leanprover/lean4:nightly-2026-12-21",
-   "findings": [
-    {
-     "check": "toolchain",
-     "level": "warn",
-     "msg": "toolchain `leanprover/lean4:nightly-2026-12-20`, expected `leanprover/lean4:nightly-2026-12-21`"
-    },
-    {
-     "check": "own pin",
-     "level": "ok",
-     "msg": "UnicodeBasic at `ca23a86`, `fgdorais/lean4-unicode-basic@nightly-testing` is `93406b0` (behind 1.0 days)"
-    }
-   ],
+   "findings": [],
    "packages": [
     {
      "inputRev": "nightly-testing",
      "name": "UnicodeBasic",
-     "rev": "ca23a86d984039c2f7141c63587d92180350e633",
+     "rev": "46a1fe7ae3dfe73e4e7f28a862e79d346b5a5028",
      "subDir": null,
      "url": "https://github.com/fgdorais/lean4-unicode-basic"
     }
@@ -433,14 +406,14 @@
    "repo": "fgdorais/lean4-unicode-extra",
    "run": {
     "conclusion": "success",
-    "head_sha": "904005dbbc03b83364a49f7ba03d38c7e33150e1",
-    "html_url": "https://github.com/fgdorais/lean4-unicode-extra/actions/runs/50645795545",
+    "head_sha": "35e21639d7bb1b986bff36b9efe341002a10af38",
+    "html_url": "https://github.com/fgdorais/lean4-unicode-extra/actions/runs/50885420156",
     "status": "completed",
-    "updated_at": "2026-12-20T15:46:54Z"
+    "updated_at": "2026-12-21T19:54:52Z"
    },
-   "sha": "904005dbbc03b83364a49f7ba03d38c7e33150e1",
-   "status": "warn",
-   "toolchain": "leanprover/lean4:nightly-2026-12-20",
+   "sha": "35e21639d7bb1b986bff36b9efe341002a10af38",
+   "status": "ok",
+   "toolchain": "leanprover/lean4:nightly-2026-12-21",
    "workflow": "cd-pipeline.yml"
   },
   {
@@ -451,12 +424,12 @@
     {
      "check": "own pin",
      "level": "ok",
-     "msg": "UnicodeBasic at `2ab6be9`, `fgdorais/lean4-unicode-basic@main` is `9e0e709` (behind 1.0 days)"
+     "msg": "UnicodeBasic at `2ab6be9`, `fgdorais/lean4-unicode-basic@main` is `9e0e709` (behind 1.3 days)"
     },
     {
      "check": "pin",
      "level": "ok",
-     "msg": "batteries at `208461c`, `leanprover-community/batteries@main` is `d733b2e` (behind 1.6 days)"
+     "msg": "batteries at `208461c`, `leanprover-community/batteries@main` is `68cbc0b` (behind 2.0 days)"
     }
    ],
    "packages": [
@@ -504,7 +477,7 @@
     {
      "check": "own pin",
      "level": "ok",
-     "msg": "UnicodeBasic at `8bc8388`, `fgdorais/lean4-unicode-basic@nightly-testing` is `93406b0` (behind 1.0 days)"
+     "msg": "UnicodeBasic at `8bc8388`, `fgdorais/lean4-unicode-basic@nightly-testing` is `46a1fe7` (behind 1.4 days)"
     }
    ],
    "packages": [
@@ -580,19 +553,19 @@
     {
      "check": "toolchain",
      "level": "warn",
-     "msg": "toolchain `leanprover/lean4:nightly-2026-12-19`, expected `leanprover/lean4:nightly-2026-12-21`"
+     "msg": "toolchain `leanprover/lean4:nightly-2026-12-20`, expected `leanprover/lean4:nightly-2026-12-21`"
     },
     {
      "check": "own pin",
      "level": "ok",
-     "msg": "\u00ablean4-scalar-arrays\u00bb at `e90d7b3`, `fgdorais/lean4-scalar-arrays@nightly-testing` is `812fd1a` (behind 1.0 days)"
+     "msg": "\u00ablean4-scalar-arrays\u00bb at `812fd1a`, `fgdorais/lean4-scalar-arrays@nightly-testing` is `0972e2f` (behind 0.2 days)"
     }
    ],
    "packages": [
     {
      "inputRev": "nightly-testing",
      "name": "\u00ablean4-scalar-arrays\u00bb",
-     "rev": "e90d7b3752fcfb86895be10efc1c2721a4cc874d",
+     "rev": "812fd1a54dcb82484fa9b4f7a2afd5ea9f748113",
      "subDir": null,
      "url": "https://github.com/fgdorais/lean4-scalar-arrays"
     }
@@ -601,21 +574,27 @@
    "repo": "fgdorais/lean4-unicode-format",
    "run": {
     "conclusion": "success",
-    "head_sha": "666f13d92c3656eac47f3ac9fa220c7d113802ed",
-    "html_url": "https://github.com/fgdorais/lean4-unicode-format/actions/runs/50800005627",
+    "head_sha": "a586e99b29aada4c8d844d7aa4b98bf43df668bd",
+    "html_url": "https://github.com/fgdorais/lean4-unicode-format/actions/runs/50885269181",
     "status": "completed",
-    "updated_at": "2026-12-21T12:25:34Z"
+    "updated_at": "2026-12-21T19:57:26Z"
    },
-   "sha": "666f13d92c3656eac47f3ac9fa220c7d113802ed",
+   "sha": "a586e99b29aada4c8d844d7aa4b98bf43df668bd",
    "status": "warn",
-   "toolchain": "leanprover/lean4:nightly-2026-12-19",
+   "toolchain": "leanprover/lean4:nightly-2026-12-20",
    "workflow": "cd-pipeline.yml"
   },
   {
    "branch": "main",
    "exists": true,
    "expected_toolchain": "leanprover/lean4:v4.38.0-rc2",
-   "findings": [],
+   "findings": [
+    {
+     "check": "pin",
+     "level": "ok",
+     "msg": "batteries at `d733b2e`, `leanprover-community/batteries@main` is `68cbc0b` (behind 0.0 days)"
+    }
+   ],
    "packages": [
     {
      "inputRev": "main",
@@ -643,18 +622,12 @@
    "branch": "nightly-testing",
    "exists": true,
    "expected_toolchain": "leanprover/lean4:nightly-2026-12-17",
-   "findings": [
-    {
-     "check": "pin",
-     "level": "warn",
-     "msg": "batteries at `b053316`, `leanprover/downstream-lean4@green` is `6cebfb4` (behind 3.0 days)"
-    }
-   ],
+   "findings": [],
    "packages": [
     {
      "inputRev": "green",
      "name": "batteries",
-     "rev": "b0533162a42af0d479e43a36e7c22f14384a7cbb",
+     "rev": "6cebfb4b5dd9915e1acfc2b4e244ede90e1a35a3",
      "subDir": "batteries",
      "url": "https://github.com/leanprover/downstream-lean4"
     }
@@ -663,13 +636,13 @@
    "repo": "fgdorais/lean4-crmath",
    "run": {
     "conclusion": "success",
-    "head_sha": "91ac944e54a5ddc43b2dbd06414a37c3799880ec",
-    "html_url": "https://github.com/fgdorais/lean4-crmath/actions/runs/50697056177",
+    "head_sha": "890aaed2bd5faaa9deddff1ea30e2b2cdad9a150",
+    "html_url": "https://github.com/fgdorais/lean4-crmath/actions/runs/50885556292",
     "status": "completed",
-    "updated_at": "2026-12-20T23:52:46Z"
+    "updated_at": "2026-12-21T19:56:56Z"
    },
-   "sha": "91ac944e54a5ddc43b2dbd06414a37c3799880ec",
-   "status": "warn",
+   "sha": "890aaed2bd5faaa9deddff1ea30e2b2cdad9a150",
+   "status": "ok",
    "toolchain": "leanprover/lean4:nightly-2026-12-17",
    "workflow": "cd-pipeline.yml"
   },
@@ -686,7 +659,7 @@
     {
      "check": "pin",
      "level": "warn",
-     "msg": "batteries at `1876942`, `leanprover-community/batteries@main` is `d733b2e` (behind 4.7 days)"
+     "msg": "batteries at `1876942`, `leanprover-community/batteries@main` is `68cbc0b` (behind 5.1 days)"
     }
    ],
    "packages": [
@@ -720,7 +693,7 @@
     {
      "check": "pin",
      "level": "warn",
-     "msg": "batteries at `b053316`, `leanprover/downstream-lean4@green` is `6cebfb4` (behind 3.0 days)"
+     "msg": "batteries at `b053316`, `leanprover/downstream-lean4@green` is `6cebfb4` (behind 3.4 days)"
     }
    ],
    "packages": [
@@ -756,7 +729,7 @@
   "stable": "leanprover/lean4:v4.37.1"
  },
  "status": "fail",
- "time": "2026-12-21T15:30:53+00:00",
+ "time": "2026-12-22T00:41:22+00:00",
  "together": {
   "main": {
    "findings": [
@@ -818,12 +791,12 @@
       "409be26": [
        "fgdorais/lean4-unicode-data"
       ],
-      "8bc8388": [
-       "fgdorais/lean4-unicode-lemmas"
-      ],
-      "ca23a86": [
+      "46a1fe7": [
        "fgdorais/lean4-parseit",
        "fgdorais/lean4-unicode-extra"
+      ],
+      "8bc8388": [
+       "fgdorais/lean4-unicode-lemmas"
       ]
      },
      "level": "warn",
@@ -833,11 +806,11 @@
      "check": "shared package",
      "groups": {
       "6cebfb4": [
-       "fgdorais/lean4-unicode-lemmas"
+       "fgdorais/lean4-unicode-lemmas",
+       "fgdorais/lean4-crmath"
       ],
       "b053316": [
        "fgdorais/lean4-unicode-data",
-       "fgdorais/lean4-crmath",
        "fgdorais/lean4-exp"
       ]
      },
