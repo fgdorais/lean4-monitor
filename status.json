@@ -64,12 +64,12 @@
    "repo": "fgdorais/lean4-mpn",
    "run": {
     "conclusion": "success",
-    "head_sha": "668985a6b4b6b84e58be71183d55ab35a50e52a1",
-    "html_url": "https://github.com/fgdorais/lean4-mpn/actions/runs/51193240158",
+    "head_sha": "5a784a4392a0ad1c9257e5ce12aef6a4288e2ef1",
+    "html_url": "https://github.com/fgdorais/lean4-mpn/actions/runs/51247817780",
     "status": "completed",
-    "updated_at": "2026-12-22T23:09:43Z"
+    "updated_at": "2026-12-23T04:39:04Z"
    },
-   "sha": "668985a6b4b6b84e58be71183d55ab35a50e52a1",
+   "sha": "5a784a4392a0ad1c9257e5ce12aef6a4288e2ef1",
    "status": "fail",
    "toolchain": "leanprover/lean4:v4.38.0-rc2",
    "workflow": "ci.yml"
@@ -82,7 +82,7 @@
     {
      "check": "pin",
      "level": "ok",
-     "msg": "batteries at `d733b2e`, `leanprover-community/batteries@main` is `68cbc0b` (behind 1.0 days)"
+     "msg": "batteries at `d733b2e`, `leanprover-community/batteries@main` is `68cbc0b` (behind 1.3 days)"
     }
    ],
    "packages": [
@@ -123,12 +123,12 @@
     {
      "check": "own pin",
      "level": "warn",
-     "msg": "\u00ablean4-scalar-arrays\u00bb at `26fe320`, `fgdorais/lean4-scalar-arrays@main` is `cb603f6` (behind 2.1 days)"
+     "msg": "\u00ablean4-scalar-arrays\u00bb at `26fe320`, `fgdorais/lean4-scalar-arrays@main` is `cb603f6` (behind 2.4 days)"
     },
     {
      "check": "own pin",
      "level": "ok",
-     "msg": "UnicodeFormat at `983aeaf`, `fgdorais/lean4-unicode-format@main` is `bbcdc3e` (behind 1.5 days)"
+     "msg": "UnicodeFormat at `983aeaf`, `fgdorais/lean4-unicode-format@main` is `bbcdc3e` (behind 1.7 days)"
     }
    ],
    "packages": [
@@ -182,12 +182,12 @@
     {
      "check": "own pin",
      "level": "ok",
-     "msg": "\u00ablean4-scalar-arrays\u00bb at `0972e2f`, `fgdorais/lean4-scalar-arrays@nightly-testing` is `343d716` (behind 0.2 days)"
+     "msg": "\u00ablean4-scalar-arrays\u00bb at `0972e2f`, `fgdorais/lean4-scalar-arrays@nightly-testing` is `343d716` (behind 0.5 days)"
     },
     {
      "check": "own pin",
      "level": "ok",
-     "msg": "UnicodeFormat at `a586e99`, `fgdorais/lean4-unicode-format@nightly-testing` is `89d626f` (behind 0.2 days)"
+     "msg": "UnicodeFormat at `a586e99`, `fgdorais/lean4-unicode-format@nightly-testing` is `89d626f` (behind 0.5 days)"
     }
    ],
    "packages": [
@@ -275,12 +275,12 @@
     {
      "check": "own pin",
      "level": "warn",
-     "msg": "UnicodeBasic at `2ab6be9`, `fgdorais/lean4-unicode-basic@main` is `9e0e709` (behind 2.3 days)"
+     "msg": "UnicodeBasic at `2ab6be9`, `fgdorais/lean4-unicode-basic@main` is `9e0e709` (behind 2.6 days)"
     },
     {
      "check": "pin",
      "level": "ok",
-     "msg": "batteries at `d733b2e`, `leanprover-community/batteries@main` is `68cbc0b` (behind 1.0 days)"
+     "msg": "batteries at `d733b2e`, `leanprover-community/batteries@main` is `68cbc0b` (behind 1.3 days)"
     }
    ],
    "packages": [
@@ -326,12 +326,12 @@
     {
      "check": "own pin",
      "level": "warn",
-     "msg": "UnicodeBasic at `409be26`, `fgdorais/lean4-unicode-basic@nightly-testing` is `2b3b071` (behind 4.1 days)"
+     "msg": "UnicodeBasic at `409be26`, `fgdorais/lean4-unicode-basic@nightly-testing` is `2b3b071` (behind 4.4 days)"
     },
     {
      "check": "pin",
      "level": "warn",
-     "msg": "batteries at `b053316`, `leanprover/downstream-lean4@green` is `de962b0` (behind 4.3 days)"
+     "msg": "batteries at `b053316`, `leanprover/downstream-lean4@green` is `451be1b` (behind 4.6 days)"
     }
    ],
    "packages": [
@@ -372,7 +372,7 @@
     {
      "check": "own pin",
      "level": "warn",
-     "msg": "UnicodeBasic at `2ab6be9`, `fgdorais/lean4-unicode-basic@main` is `9e0e709` (behind 2.3 days)"
+     "msg": "UnicodeBasic at `2ab6be9`, `fgdorais/lean4-unicode-basic@main` is `9e0e709` (behind 2.6 days)"
     }
    ],
    "packages": [
@@ -434,12 +434,12 @@
     {
      "check": "own pin",
      "level": "warn",
-     "msg": "UnicodeBasic at `2ab6be9`, `fgdorais/lean4-unicode-basic@main` is `9e0e709` (behind 2.3 days)"
+     "msg": "UnicodeBasic at `2ab6be9`, `fgdorais/lean4-unicode-basic@main` is `9e0e709` (behind 2.6 days)"
     },
     {
      "check": "pin",
      "level": "warn",
-     "msg": "batteries at `208461c`, `leanprover-community/batteries@main` is `68cbc0b` (behind 2.9 days)"
+     "msg": "batteries at `208461c`, `leanprover-community/batteries@main` is `68cbc0b` (behind 3.2 days)"
     }
    ],
    "packages": [
@@ -492,12 +492,12 @@
     {
      "check": "own pin",
      "level": "warn",
-     "msg": "UnicodeBasic at `8bc8388`, `fgdorais/lean4-unicode-basic@nightly-testing` is `2b3b071` (behind 2.3 days)"
+     "msg": "UnicodeBasic at `8bc8388`, `fgdorais/lean4-unicode-basic@nightly-testing` is `2b3b071` (behind 2.6 days)"
     },
     {
      "check": "pin",
      "level": "warn",
-     "msg": "batteries at `6cebfb4`, `leanprover/downstream-lean4@green` is `de962b0` (behind 3.5 days)"
+     "msg": "batteries at `6cebfb4`, `leanprover/downstream-lean4@green` is `451be1b` (behind 3.8 days)"
     }
    ],
    "packages": [
@@ -578,7 +578,7 @@
     {
      "check": "own pin",
      "level": "ok",
-     "msg": "\u00ablean4-scalar-arrays\u00bb at `0972e2f`, `fgdorais/lean4-scalar-arrays@nightly-testing` is `343d716` (behind 0.2 days)"
+     "msg": "\u00ablean4-scalar-arrays\u00bb at `0972e2f`, `fgdorais/lean4-scalar-arrays@nightly-testing` is `343d716` (behind 0.5 days)"
     }
    ],
    "packages": [
@@ -645,7 +645,7 @@
     {
      "check": "pin",
      "level": "warn",
-     "msg": "batteries at `6cebfb4`, `leanprover/downstream-lean4@green` is `de962b0` (behind 3.5 days)"
+     "msg": "batteries at `6cebfb4`, `leanprover/downstream-lean4@green` is `451be1b` (behind 3.8 days)"
     }
    ],
    "packages": [
@@ -684,7 +684,7 @@
     {
      "check": "pin",
      "level": "warn",
-     "msg": "batteries at `1876942`, `leanprover-community/batteries@main` is `68cbc0b` (behind 6.0 days)"
+     "msg": "batteries at `1876942`, `leanprover-community/batteries@main` is `68cbc0b` (behind 6.3 days)"
     }
    ],
    "packages": [
@@ -723,7 +723,7 @@
     {
      "check": "pin",
      "level": "warn",
-     "msg": "batteries at `b053316`, `leanprover/downstream-lean4@green` is `de962b0` (behind 4.3 days)"
+     "msg": "batteries at `b053316`, `leanprover/downstream-lean4@green` is `451be1b` (behind 4.6 days)"
     }
    ],
    "packages": [
@@ -759,7 +759,7 @@
   "stable": "leanprover/lean4:v4.37.1"
  },
  "status": "fail",
- "time": "2026-12-22T23:11:38+00:00",
+ "time": "2026-12-23T06:06:47+00:00",
  "together": {
   "main": {
    "findings": [
