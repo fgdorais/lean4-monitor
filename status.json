@@ -82,7 +82,7 @@
     "status": "completed",
     "updated_at": "2026-12-24T00:30:07Z"
    },
-   "sha": "b83826b77c5fbcdfde59f7906406ecfd7d1fe9df",
+   "sha": "0dd5a0ceb79f19a3b2dc2fbc4baf17dbbf713a04",
    "status": "fail",
    "toolchain": "leanprover/lean4:v4.38.0-rc2",
    "workflow": "ci.yml"
@@ -95,7 +95,7 @@
     {
      "check": "pin",
      "level": "warn",
-     "msg": "batteries at `d733b2e`, `leanprover-community/batteries@main` is `de24349` (behind 4.0 days)"
+     "msg": "batteries at `d733b2e`, `leanprover-community/batteries@main` is `de24349` (behind 4.3 days)"
     }
    ],
    "packages": [
@@ -136,12 +136,12 @@
     {
      "check": "own pin",
      "level": "warn",
-     "msg": "\u00ablean4-scalar-arrays\u00bb at `26fe320`, `fgdorais/lean4-scalar-arrays@main` is `d794a66` (behind 5.1 days)"
+     "msg": "\u00ablean4-scalar-arrays\u00bb at `26fe320`, `fgdorais/lean4-scalar-arrays@main` is `d794a66` (behind 5.4 days)"
     },
     {
      "check": "own pin",
      "level": "warn",
-     "msg": "UnicodeFormat at `983aeaf`, `fgdorais/lean4-unicode-format@main` is `deb800e` (behind 4.4 days)"
+     "msg": "UnicodeFormat at `983aeaf`, `fgdorais/lean4-unicode-format@main` is `deb800e` (behind 4.7 days)"
     }
    ],
    "packages": [
@@ -195,12 +195,12 @@
     {
      "check": "own pin",
      "level": "ok",
-     "msg": "\u00ablean4-scalar-arrays\u00bb at `6351765`, `fgdorais/lean4-scalar-arrays@nightly-testing` is `d4628f6` (behind 0.2 days)"
+     "msg": "\u00ablean4-scalar-arrays\u00bb at `6351765`, `fgdorais/lean4-scalar-arrays@nightly-testing` is `d4628f6` (behind 0.5 days)"
     },
     {
      "check": "own pin",
      "level": "ok",
-     "msg": "UnicodeFormat at `d422a8b`, `fgdorais/lean4-unicode-format@nightly-testing` is `e08dd32` (behind 0.2 days)"
+     "msg": "UnicodeFormat at `d422a8b`, `fgdorais/lean4-unicode-format@nightly-testing` is `e08dd32` (behind 0.5 days)"
     }
    ],
    "packages": [
@@ -288,12 +288,12 @@
     {
      "check": "own pin",
      "level": "warn",
-     "msg": "UnicodeBasic at `2ab6be9`, `fgdorais/lean4-unicode-basic@main` is `9e0e709` (behind 5.3 days)"
+     "msg": "UnicodeBasic at `2ab6be9`, `fgdorais/lean4-unicode-basic@main` is `9e0e709` (behind 5.6 days)"
     },
     {
      "check": "pin",
      "level": "warn",
-     "msg": "batteries at `d733b2e`, `leanprover-community/batteries@main` is `de24349` (behind 4.0 days)"
+     "msg": "batteries at `d733b2e`, `leanprover-community/batteries@main` is `de24349` (behind 4.3 days)"
     }
    ],
    "packages": [
@@ -330,7 +330,13 @@
    "branch": "nightly-testing",
    "exists": true,
    "expected_toolchain": "leanprover/lean4:nightly-2026-12-25",
-   "findings": [],
+   "findings": [
+    {
+     "check": "pin",
+     "level": "ok",
+     "msg": "batteries at `f007e1b`, `leanprover/downstream-lean4@green` is `51cf6db` (behind 0.7 days)"
+    }
+   ],
    "packages": [
     {
      "inputRev": "nightly-testing",
@@ -369,7 +375,7 @@
     {
      "check": "own pin",
      "level": "warn",
-     "msg": "UnicodeBasic at `2ab6be9`, `fgdorais/lean4-unicode-basic@main` is `9e0e709` (behind 5.3 days)"
+     "msg": "UnicodeBasic at `2ab6be9`, `fgdorais/lean4-unicode-basic@main` is `9e0e709` (behind 5.6 days)"
     }
    ],
    "packages": [
@@ -431,12 +437,12 @@
     {
      "check": "own pin",
      "level": "warn",
-     "msg": "UnicodeBasic at `2ab6be9`, `fgdorais/lean4-unicode-basic@main` is `9e0e709` (behind 5.3 days)"
+     "msg": "UnicodeBasic at `2ab6be9`, `fgdorais/lean4-unicode-basic@main` is `9e0e709` (behind 5.6 days)"
     },
     {
      "check": "pin",
      "level": "warn",
-     "msg": "batteries at `208461c`, `leanprover-community/batteries@main` is `de24349` (behind 5.9 days)"
+     "msg": "batteries at `208461c`, `leanprover-community/batteries@main` is `de24349` (behind 6.2 days)"
     }
    ],
    "packages": [
@@ -480,7 +486,13 @@
    "branch": "nightly-testing",
    "exists": true,
    "expected_toolchain": "leanprover/lean4:nightly-2026-12-25",
-   "findings": [],
+   "findings": [
+    {
+     "check": "pin",
+     "level": "ok",
+     "msg": "batteries at `f007e1b`, `leanprover/downstream-lean4@green` is `51cf6db` (behind 0.7 days)"
+    }
+   ],
    "packages": [
     {
      "inputRev": "main",
@@ -559,7 +571,7 @@
     {
      "check": "own pin",
      "level": "ok",
-     "msg": "\u00ablean4-scalar-arrays\u00bb at `6351765`, `fgdorais/lean4-scalar-arrays@nightly-testing` is `d4628f6` (behind 0.2 days)"
+     "msg": "\u00ablean4-scalar-arrays\u00bb at `6351765`, `fgdorais/lean4-scalar-arrays@nightly-testing` is `d4628f6` (behind 0.5 days)"
     }
    ],
    "packages": [
@@ -603,12 +615,12 @@
    "repo": "fgdorais/lean4-crmath",
    "run": {
     "conclusion": "success",
-    "head_sha": "2f5f42fe15a62b238d831f08b1b77b9cb1813d32",
-    "html_url": "https://github.com/fgdorais/lean4-crmath/actions/runs/51780070807",
+    "head_sha": "a40440a364e5e1dd7e28c9cf33c594aeee4e113a",
+    "html_url": "https://github.com/fgdorais/lean4-crmath/actions/runs/51903056147",
     "status": "completed",
-    "updated_at": "2026-12-25T11:48:19Z"
+    "updated_at": "2026-12-26T05:30:20Z"
    },
-   "sha": "2f5f42fe15a62b238d831f08b1b77b9cb1813d32",
+   "sha": "a40440a364e5e1dd7e28c9cf33c594aeee4e113a",
    "status": "ok",
    "toolchain": "leanprover/lean4:v4.38.0-rc2",
    "workflow": "cd-pipeline.yml"
@@ -617,12 +629,18 @@
    "branch": "nightly-testing",
    "exists": true,
    "expected_toolchain": "leanprover/lean4:nightly-2026-12-25",
-   "findings": [],
+   "findings": [
+    {
+     "check": "pin",
+     "level": "ok",
+     "msg": "batteries at `757b462`, `leanprover/downstream-lean4@green` is `51cf6db` (behind 0.1 days)"
+    }
+   ],
    "packages": [
     {
      "inputRev": "green",
      "name": "batteries",
-     "rev": "f007e1b23db69e24cf628103eeb1ed8a327d1085",
+     "rev": "757b46249a06181d3e12b62fb2d1b6a08a46e2e0",
      "subDir": "batteries",
      "url": "https://github.com/leanprover/downstream-lean4"
     }
@@ -631,12 +649,12 @@
    "repo": "fgdorais/lean4-crmath",
    "run": {
     "conclusion": "success",
-    "head_sha": "c3a1b8072acf06206d99ff3c59eb210fb1049197",
-    "html_url": "https://github.com/fgdorais/lean4-crmath/actions/runs/51785074289",
+    "head_sha": "4a9cf2136d48b1a7da5a82020752312897c60c1f",
+    "html_url": "https://github.com/fgdorais/lean4-crmath/actions/runs/51903186246",
     "status": "completed",
-    "updated_at": "2026-12-25T12:30:24Z"
+    "updated_at": "2026-12-26T05:32:00Z"
    },
-   "sha": "c3a1b8072acf06206d99ff3c59eb210fb1049197",
+   "sha": "4a9cf2136d48b1a7da5a82020752312897c60c1f",
    "status": "ok",
    "toolchain": "leanprover/lean4:nightly-2026-12-25",
    "workflow": "cd-pipeline.yml"
@@ -654,7 +672,7 @@
     {
      "check": "pin",
      "level": "fail",
-     "msg": "batteries at `1876942`, `leanprover-community/batteries@main` is `de24349` (behind 9.0 days)"
+     "msg": "batteries at `1876942`, `leanprover-community/batteries@main` is `de24349` (behind 9.3 days)"
     }
    ],
    "packages": [
@@ -690,6 +708,11 @@
      "level": "fail",
      "msg": "build failure",
      "url": "https://github.com/fgdorais/lean4-exp/actions/runs/51820570372"
+    },
+    {
+     "check": "pin",
+     "level": "ok",
+     "msg": "batteries at `f007e1b`, `leanprover/downstream-lean4@green` is `51cf6db` (behind 0.7 days)"
     }
    ],
    "packages": [
@@ -725,7 +748,7 @@
   "stable": "leanprover/lean4:v4.37.1"
  },
  "status": "fail",
- "time": "2026-12-25T22:59:07+00:00",
+ "time": "2026-12-26T05:58:40+00:00",
  "together": {
   "main": {
    "findings": [
@@ -783,8 +806,24 @@
    "status": "warn"
   },
   "nightly-testing": {
-   "findings": [],
-   "status": "ok"
+   "findings": [
+    {
+     "check": "shared package",
+     "groups": {
+      "757b462": [
+       "fgdorais/lean4-crmath"
+      ],
+      "f007e1b": [
+       "fgdorais/lean4-unicode-data",
+       "fgdorais/lean4-unicode-lemmas",
+       "fgdorais/lean4-exp"
+      ]
+     },
+     "level": "warn",
+     "msg": "projects pin leanprover/downstream-lean4/batteries@green at 2 different revs"
+    }
+   ],
+   "status": "warn"
   }
  }
 }
